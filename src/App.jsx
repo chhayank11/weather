@@ -27,7 +27,7 @@ const App = () => {
     <div className="app">
       <div className="searchsection">
         <input
-          type="search"
+          type="text"
           placeholder="Enter city name"
           value={city}
           onChange={(e) => setCity(e.target.value)}
